@@ -22,8 +22,10 @@
 
 <br>
 
-### stack
+<h3 align="center">stack</h3>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,nodejs,express,fastapi,postgres,mongodb,mysql,redis,react,html,tailwind,pytorch,tensorflow,sklearn,aws,docker,kubernetes,linux,git,github,vscode&perline=12&theme=dark" width="580" alt="Python, C++, JavaScript, TypeScript, Node.js, Express, FastAPI, PostgreSQL, MongoDB, MySQL, Redis, React, HTML, Tailwind CSS, PyTorch, TensorFlow, Scikit-learn, AWS, Docker, Kubernetes, Linux, Git, GitHub, VS Code">
-
-<sub>also React Native</sub>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,nodejs,express,fastapi,postgres,mongodb,mysql,redis,react,html,tailwind,pytorch,tensorflow,sklearn,aws,docker,kubernetes,linux,git,github,vscode&perline=12&theme=dark" width="580" alt="Python, C++, JavaScript, TypeScript, Node.js, Express, FastAPI, PostgreSQL, MongoDB, MySQL, Redis, React, HTML, Tailwind CSS, PyTorch, TensorFlow, Scikit-learn, AWS, Docker, Kubernetes, Linux, Git, GitHub, VS Code">
+  <br>
+  <sub>also React Native</sub>
+</p>
