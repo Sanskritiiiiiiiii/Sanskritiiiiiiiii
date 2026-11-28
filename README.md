@@ -15,10 +15,12 @@
 
 ### projects
 
+<p align="center">
 <a href="https://github.com/Sanskritiiiiiiiii/autodev-ops-agent"><img src="./autodev.svg" width="410" alt="AutoDev-Ops Agent: turns an error log into a proposed code patch"></a>
 <a href="https://github.com/Sanskritiiiiiiiii/safepaste-ai"><img src="./safepaste.svg" width="410" alt="SafePaste AI: a VS Code extension that checks pasted code for risks"></a>
+</p>
 
-<p><a href="https://github.com/Sanskritiiiiiiiii/BHEL-SmartStock"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Sanskritiiiiiiiii/Sanskritiiiiiiiii/main/smartstock-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/Sanskritiiiiiiiii/Sanskritiiiiiiiii/main/smartstock.svg?v=2" width="76%" alt="BHEL SmartStock: inventory, supplier bidding and demand forecasting. Independent team prototype, not deployed at BHEL."></picture></a><a href="https://mmis-frontend.onrender.com/login"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Sanskritiiiiiiiii/Sanskritiiiiiiiii/main/smartstock-live-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/Sanskritiiiiiiiii/Sanskritiiiiiiiii/main/smartstock-live.svg?v=2" width="23.8%" alt="Open the SmartStock live application"></picture></a></p>
+<p align="center"><a href="https://github.com/Sanskritiiiiiiiii/BHEL-SmartStock"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Sanskritiiiiiiiii/Sanskritiiiiiiiii/main/smartstock-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/Sanskritiiiiiiiii/Sanskritiiiiiiiii/main/smartstock.svg?v=2" width="74.1%" alt="BHEL SmartStock: inventory, supplier bidding and demand forecasting. Independent team prototype, not deployed at BHEL."></picture></a><a href="https://mmis-frontend.onrender.com/login"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Sanskritiiiiiiiii/Sanskritiiiiiiiii/main/smartstock-live-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/Sanskritiiiiiiiii/Sanskritiiiiiiiii/main/smartstock-live.svg?v=2" width="23.15%" alt="Open the SmartStock live application"></picture></a></p>
 
 <br>
 
