@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./header-mobile.svg">
-  <img src="./header.svg" width="100%" alt="Hey, I'm Sanskriti. I build backend and AI things. Mathematics and Computing student exploring AI engineering, system design and cloud architecture.">
+  <img src="./header.svg" width="100%" alt="Hey, I'm Sanskriti. I build backend and AI things. Mathematics and Computing student exploring AI engineering, gen ai, llm, rag and cloud architecture">
 </picture>
 
 <p align="center">
